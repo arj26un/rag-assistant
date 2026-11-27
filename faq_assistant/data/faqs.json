@@ -1,0 +1,16 @@
+[
+  {"q": "What are the library opening hours?", "a": "The central library is open Monday to Saturday, 8:00 AM to 10:00 PM, and Sunday 10:00 AM to 6:00 PM. During exams it stays open 24x7."},
+  {"q": "How do I pay my semester fees?", "a": "Fees can be paid online through the student portal (Finance > Pay Fees) via UPI, net banking or card, or at the accounts office counter between 10 AM and 3 PM on working days."},
+  {"q": "What is the last date to register for courses?", "a": "Course registration closes on the 15th day after the semester begins. Late registration is allowed for 5 more days with a Rs. 500 fine."},
+  {"q": "What is the minimum attendance required to sit for exams?", "a": "Students need at least 75% attendance in each course. Between 65% and 75% requires a medical certificate or condonation approval from the Head of Department."},
+  {"q": "How can I apply for a hostel room?", "a": "Apply through the student portal under Hostel > New Application. Allotment is based on distance from home and academic year. Contact the warden's office for emergencies."},
+  {"q": "Where can I get my bonafide or transfer certificate?", "a": "Submit a request in the student portal under Certificates. Bonafide certificates are issued in 2 working days, transfer certificates in 7 working days."},
+  {"q": "How do I reset my student portal or WiFi password?", "a": "Use the 'Forgot password' link on the portal login page. If it fails, visit the IT Helpdesk (Admin Block, Room 104) with your ID card."},
+  {"q": "How do I apply for a scholarship?", "a": "Scholarship notifications are posted on the portal each July. Upload income certificate, previous marksheet and bank details under Scholarships > Apply before the deadline."},
+  {"q": "What is the grading system?", "a": "We follow a 10-point CGPA system: O=10, A+=9, A=8, B+=7, B=6, C=5, P=4, F=0. A minimum of 4 (P) is needed to pass a course."},
+  {"q": "How do I join a student club or society?", "a": "Clubs hold recruitment during the first two weeks of each semester. Check the Student Activities page or visit the Student Affairs office for the list of clubs."},
+  {"q": "Where is the placement cell and how do I register?", "a": "The Training & Placement Cell is in the Admin Block, 2nd floor. Register on the placement portal with your resume; registration opens in the 5th semester."},
+  {"q": "Is there a campus medical facility?", "a": "Yes. The health centre next to the main gate is open 9 AM to 8 PM with a doctor on call 24x7. Ambulance: ext. 100."},
+  {"q": "How do I apply for a re-evaluation of my exam paper?", "a": "Apply within 7 days of result declaration on the portal under Examinations > Re-evaluation. Fee is Rs. 500 per paper."},
+  {"q": "What are the bus timings?", "a": "College buses leave the main gate at 7:30 AM and 8:15 AM, and return at 4:30 PM and 5:30 PM. Route maps are on the Transport page."}
+]
